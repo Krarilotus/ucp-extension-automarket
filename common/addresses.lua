@@ -1,6 +1,6 @@
 local function bind(core, name, pattern)
-  local site, reason = core.AOBScanUnique(pattern)
-  assert(site, name .. ": " .. (reason or "binding unavailable"))
+  local ok, site = pcall(core.AOBScan, pattern)
+  assert(ok, name .. ": not found")
   return site
 end
 
