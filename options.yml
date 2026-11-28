@@ -7,7 +7,8 @@ options:
     hasHeader: true
     display: UCP2Switch
     category:
-      - "{{qol}}"
+      - '{{qol}}'
+      - '{{cat_economy_controls}}'
     contents:
       type: boolean
       value: false
@@ -17,7 +18,8 @@ options:
     hasHeader: true
     display: UCP2Slider
     category:
-      - "{{balance_changes}}"
+      - '{{balance_changes}}'
+      - '{{cat_trade_economy}}'
     contents:
       min: 0
       max: 100
