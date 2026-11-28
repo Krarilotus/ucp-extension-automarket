@@ -3,7 +3,7 @@ meta:
 options:
   - url: automarket.ui.buySellSliders.scrollWheel.invert
     header: "Reverse the wheel on Automarket sliders"
-    text: "Point at a buy or sell slider and scroll to adjust the threshold."
+    text: "When enabled, scrolling up increases the threshold."
     hasHeader: true
     display: UCP2Switch
     category:
